@@ -1,0 +1,9 @@
+Speech recognition model: Arabic FastConformer Hybrid Large (PCD) v1.0 by NVIDIA.
+Source: https://huggingface.co/nvidia/stt_ar_fastconformer_hybrid_large_pcd_v1.0
+ONNX export: https://huggingface.co/OpenVoiceOS-Model-Exports/stt_ar_fastconformer_hybrid_large_pcd_v1.0_onnx
+Pinned export revision: c5f78db4d5a8da706ab74cad73481c18b8d736b9.
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Changes: ConvInteger layers in model.int8.onnx were rewritten as Conv so the model runs in web browsers, and the word list was converted to JSON. The weights are unchanged.
+Runtime: ONNX Runtime Web, MIT license. See licenses/ONNX-RUNTIME-LICENSE.txt.
+
+Fonts: Amiri, Newsreader and Figtree. SIL Open Font License 1.1. See licenses/OFL-FONTS.txt.
